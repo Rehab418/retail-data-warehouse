@@ -14,7 +14,6 @@ An end-to-end retail data engineering project built with **Python, Pandas, and P
 - [Repository Structure](#repository-structure)
 - [Key Concepts](#key-concepts)
 - [Future Improvements](#future-improvements)
-- [Disclaimer](#disclaimer)
 
 ## Project Overview
 
@@ -138,6 +137,3 @@ retail-data-warehouse/
 
 This project was developed as a hands-on portfolio project to apply Python-based ETL development, PostgreSQL data loading, and dimensional data warehouse modeling.
 
-## Disclaimer
-
-This project is intended for educational and portfolio purposes. Dataset attribution and usage terms should be reviewed before redistributing source data.
